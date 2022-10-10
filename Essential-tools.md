@@ -17,3 +17,9 @@ Disk Usage Analyzer (Discover store) to find out what takes up space on disk as 
 ProtonUp-Qt to download the latest Proton-GE (allternative bleeding edge version of Valve's Proton, the compatibility layer between Linux and Windows) and add/remove Steam Compatibility Tools.
 
 Flatseal to give Flatpak (installed through Discover store) applications more permissions, e.g. to allow Bottles to access the `/home/deck` directory or `/run/media/mmcblk0p1` (MicroSD location).
+
+## Plugin Loaders
+
+[Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader/) ([Homepage](https://deckbrew.xyz/en/user-guide/home)) is a plugin loader that allows to extend the functionality of the system with plugins that enable themes, manual fan curve adjustment, more detailed CPU/GPU settings, saturation editing, a notebook, GameFAQs viewer, and more. The plugins are downloaded via an integrated store.
+
+CrankShaft (WEB LINK) is another plugin loader not compatible with Decky.
