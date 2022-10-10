@@ -1,6 +1,6 @@
-# How to mod your games.
+# How to mod your games
 
-All of this happens in Desktop mode, of course.
+All of this happens in **Desktop mode**, of course.
 
 For a handful of games, there are Linux native tools, like Scarab for Hollow Knight, hephaestus/modmanager (run hephaestus first) for Hades. They should work properly without additional setup.
 
