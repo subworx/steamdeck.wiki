@@ -16,3 +16,26 @@ mkswap swapfile                             # turn the file into usable swap sto
 swapon swapfile                             # actually activate the swap
 steamos-readonly enable                     # re-enable system write protection
 ```
+
+# "Return to Gaming Mode" shortcut
+You can drag it to the bottom panel next to the other icons so you don't have to always minimize the desktop to find it.
+
+If the icon is missing from your desktop for whatever reason, create a new file in any text editor and name it `~/Desktop/Return.desktop`.
+
+File contents:
+
+```
+[Desktop Entry]
+Name=Return to Gaming Mode
+Exec=qdbus org.kde.Shutdown /Shutdown org.kde.Shutdown.logout
+Icon=steamdeck-gaming-return
+Terminal=false
+Type=Application
+StartupNotify=false
+```
+
+# Move Screenshot location
+By default, screenshots are buried somewhere in the directory structure (have to look up where, I already changed it).
+- Create a directory in a new, better to find location like `~/Desktop/Screenshots` or `~/Pictures/Screenshots` or whatever suits you.
+- In Desktop mode, open the Steam client.
+- Menu Steam -> Settings -> In-Game. Click the button "Screenshot Folder" and navigate to the directory you just created.
