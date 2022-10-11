@@ -1,8 +1,8 @@
-#xdg-desktop-portal automatic fix
+# xdg-desktop-portal automatic fix
 
-#SyncThing autostart
+# SyncThing autostart
 
-#8 GB Swap
+# 8 GB Swap
 Swap (pagefile on Windows) by default is set to 1 GB. Some games can profit from improving this to 4 or even 8 GB.
 
 Run the following commands in a `Konsole` window to change swap size. No reboot required, survives OS updates, can be undone by running the exact same commands while changing `count=8` back to `count=1`. Note that the text following `#` is a comment and does **not** need to be typed.
