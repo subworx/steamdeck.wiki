@@ -25,6 +25,8 @@ Using ssh/puTTY to connect from PC to the Deck with a command line can be quite 
 - Click the button "Desktop Configuration".
 - Adjust to your liking. Example: RB/RT = left mouse click (for right handed people), LB/LT = right mouse click, X = Space, A = Return, B = Escape, Y = Tab, one of the back buttons = F11 (browser fullscreen), left touchpad = scroll wheel (turn up sensitivity, move finger in circular motion), left touchpad press = right mouse click, dpad directions = arrow keys up/down/left/right.
 
+A [nearly excessive guide to Steam Input](https://steamcommunity.com/sharedfiles/filedetails/?id=2804823261) can be found in the Steam Community.
+
 # File paths on your Deck
 This! Is! LINUX! \*kick\*. 
 
