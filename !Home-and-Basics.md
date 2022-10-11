@@ -58,3 +58,10 @@ This is an incomplete list of the most important locations:
 │   └ homebrew   # only exists if you installed Decky Loader
 └ run/media/mmcblk0p1   # microSD formatted through SteamOS
 ```
+
+# Deadzone calibration
+The thumb sticks by default have a very big deadzone set, that is a zone where you start moving the stick but the system does not yet react to the movement at all. Only once you get over the deadzone limit, the console registers it as stick movement. This can lead to yanky behaviour and make controlling shooters and the desktop mouse hard to impossible.
+
+There's a nice [guide on reddit](https://www.reddit.com/r/SteamDeck/comments/w2gos4/psa_optimize_your_deadzones/) explaining everything with pictures.
+
+TL;DR: The default 8000 is **way** too high, you should be fine with 2000.
