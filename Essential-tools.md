@@ -2,7 +2,7 @@ The Discover store (hereafter referred to as 'Discover') is your main and easies
 
 # File Transfer
 
-- **SyncThing GTK** (Discover) / **SyncTrayzor** (Windows, [GitHub](https://github.com/canton7/SyncTrayzor)) to sync single files between Deck and PC, like [emulator](https://github.com/subworx/steamdeck/wiki/Emulation) saves or saves for [games without cloud sync](https://github.com/subworx/steamdeck/wiki/Games-without-Cloud-sync). The [Various Tips](https://github.com/subworx/steamdeck/wiki/Various Tips) page shows a way to start the service automatically on every reboot so you don't even have to switch to Desktop mode to sync your files.
+- **SyncThing GTK** (Discover) / **SyncTrayzor** (Windows, [GitHub](https://github.com/canton7/SyncTrayzor)) to sync single files between Deck and PC, like [emulator](https://github.com/subworx/steamdeck/wiki/Emulation) saves or saves for [games without cloud sync](https://github.com/subworx/steamdeck/wiki/Games-without-Cloud-sync).<br>This [reddit post](https://www.reddit.com/r/SteamDeck/comments/vocyi5/start_syncthing_automatically_on_steamdeck_even/) shows a way to start the service automatically on every reboot so you don't even have to switch to Desktop mode to sync your files. Also this fixes an incompatibility in case you use Decky-Loader (plugin loader, see below).
 
 - **Warpinator** (Discover) / **Winpinator** ([Windows](https://winpinator.swisz.cz/)) to transfer multiple large files at once, like a Steam game already downloaded to PC, a bunch of mods, or your ROM collection.
 
