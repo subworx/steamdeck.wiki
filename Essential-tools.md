@@ -2,7 +2,7 @@ The Discover store (hereafter referred to as 'Discover') is your main and easies
 
 # File Transfer
 
-- SyncThing (Discover)/ SyncTrayzor (Windows, [GitHub](https://github.com/canton7/SyncTrayzor)) to sync single files between Deck and PC, like emulator (WIKI PAGE LINK) saves or saves for games without cloud sync (WIKI PAGE LINK).
+- SyncThing (Discover)/ SyncTrayzor (Windows, [GitHub](https://github.com/canton7/SyncTrayzor)) to sync single files between Deck and PC, like emulator (WIKI PAGE LINK) saves or saves for [games without cloud sync](https://github.com/subworx/steamdeck/wiki/Games-without-Cloud-sync).
 
 - Warpinator (Discover)/ Winpinator ([Windows](https://winpinator.swisz.cz/)) to transfer multiple large files at once, like a Steam game already downloaded to PC, a bunch of mods, or your ROM collection.
 
