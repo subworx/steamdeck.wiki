@@ -6,6 +6,11 @@ Quite some stuff here requires root/sudo (superuser do) permissions to change so
 - Type `passwd`. A prompt to enter your new password shows up. 
 - Type (and memorize!) whatever you want. You will **not** see any visual feedback, just keep typing and press Enter. A "Confirm password" prompt will appear, so do that and type the password again.
 
+# Reset password
+Should you ever need to reset the password, this can be done without wiping the deck by creating a SteamOS installation stick, booting it and, instead of installing, using the included shell to remove the custom password files to revert back to no password at all.
+
+A nice guide can be found on [reddit](https://www.reddit.com/r/SteamDeck/comments/xrez82/unable_to_reset_your_admin_password_try_this/).
+
 # Remote access via SSH
 
 Using ssh/puTTY to connect from PC to the Deck with a command line can be quite nice for doing tasks without leaving game mode, e.g. moving files around or getting temperature sensor readings while playing.
