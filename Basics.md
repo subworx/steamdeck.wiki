@@ -20,6 +20,11 @@ Using ssh/puTTY to connect from PC to the Deck with a command line can be quite 
 - `sudo systemctl start sshd` - no password required here as `sudo` caches access for a while.
 - Now from your computer, use ssh or puTTY to connect to the Deck's IP on port 22. Login as user `deck`, use the password you set before.
 
+# Mouse controls for Desktop mode
+- In Desktop mode, open the Steam client, menu Steam -> Settings -> Controller.
+- Click the button "Desktop Configuration".
+- Adjust to your liking. Example: RB/RT = left mouse click (for right handed people), LB/LT = right mouse click, X = Space, A = Return, B = Escape, Y = Tab, one of the back buttons = F11 (browser fullscreen), left touchpad = scroll wheel (turn up sensitivity, move finger in circular motion), left touchpad press = right mouse click, dpad directions = arrow keys up/down/left/right.
+
 # File paths on your Deck
 This! Is! LINUX! \*kick\*. 
 
