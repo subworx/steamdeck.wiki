@@ -1,6 +1,6 @@
 The Discover store (hereafter referred to as 'Discover') is your main and easiest source to install additional software. The software comes in packages called `Flatpak`.
 
-#File Transfer
+# File Transfer
 
 - **SyncThing GTK** (Discover) / **SyncTrayzor** (Windows, [GitHub](https://github.com/canton7/SyncTrayzor)) to sync single files between Deck and PC, like [emulator](https://github.com/subworx/steamdeck/wiki/Emulation) saves or saves for [games without cloud sync](https://github.com/subworx/steamdeck/wiki/Games-without-Cloud-sync). The [Various Tips](https://github.com/subworx/steamdeck/wiki/Various Tips) page shows a way to start the service automatically on every reboot so you don't even have to switch to Desktop mode to sync your files.
 
@@ -9,7 +9,7 @@ The Discover store (hereafter referred to as 'Discover') is your main and easies
 - Samba, scp as built-in methods for large transfers. Maybe describe setup later.
   - access through Dolphin file manager
 
-#System
+# System
 
 - **Bottles** (Discover) is a tool to manage Wine/Proton prefixes (the separate emulated Windows installations that run your Windows executables under Linux), so you can install missing libraries (Microsoft Visual C++ Redistributable and similar), edit the registry and similar. 
 
@@ -23,7 +23,7 @@ The Discover store (hereafter referred to as 'Discover') is your main and easies
 
 - **Protontricks** (Discover) is a wrapper to run winetricks for Proton enabled games. Winetricks installs missing runtimes and stuff like that.
 
-#Plugins, Loaders
+# Plugins, Loaders
 
 - **[SteamTinkerLaunch](https://github.com/frostworx/steamtinkerlaunch/)** ([Wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/), [Steam Deck Instructions](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck)) originally was designed for desktop Linux PCs, but somewhat works on the Deck as well. It installs itself as Compatibility Tool and offers tons of options if selected, like running an extra executable once, start Vortex, Cheat Engine, ReShade, SpecialK and way more. This [2021 article on boilingsteam.com](https://boilingsteam.com/supercharge-steam-with-steamtinkerlaunch-stl/) explains it pretty nicely, but ignore the old installation instructions there.
 
@@ -31,6 +31,6 @@ The Discover store (hereafter referred to as 'Discover') is your main and easies
 
 - **CrankShaft** (WEB LINK) is another plugin loader not compatible with Decky.
 
-#Miscellaneous
+# Miscellaneous
 
 - **SGDBoop** (Discover) is an extension that allows to installl [StreamGridDB](https://www.steamgriddb.com) images for Steam (mainly non-Steam games and emulated titles) through your browser. SteamGridDB is a huge database of icons, logos, so-called heros etc. For setup, check out the [instructions for SGDBoop](https://www.steamgriddb.com/boop). If the test popup does not show, this is due to a SteamOS bug by Valve. Open `Konsole` and run `systemctl restart --user xdg-desktop-portal`. Now the test popup will show instantly. Until Valve fixes this, the command will need to be repeated every time you switch to desktop and nothing pops up when trying to add an image to Steam. The [Various Tips](https://github.com/subworx/steamdeck/wiki/Various Tips) page shows a way to do that automatically every time you switch to desktop.
