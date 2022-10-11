@@ -25,3 +25,36 @@ Using ssh/puTTY to connect to the Deck with a command line can be quite nice for
 - `sudo systemctl enable sshd` - enter the password you set before
 - `sudo systemctl start sshd` - no password required here as `sudo` caches access for a while.
 - Now from your computer, use ssh or puTTY to connect to the Deck's IP on port 22. Login as user `deck`, use the password you set before.
+
+# File paths on your Deck
+This! Is! LINUX! \*kick\*. 
+
+In contrast to Windows `C:\`, in Linux paths are separated with `/` and no drives exist, everything can be found under `/` (root directory, not to be confused with the user `root`'s home directory `/root`).
+
+Your home directory (equivalent to `C:\Users\YourUserName`) is `/home/deck` (since the default username is `deck`). This can be shortened to `~`, so if you need to change to `/home/deck/Desktop`, you can instead type `~/Desktop`.
+
+This is an incomplete list of the most important locations:
+
+```
+/  # root
+└ home
+│ └ deck
+│   └ .config   # configuration data for the OS and several emulators, Decky plugins, the whole Ryujinx storage, ...
+│   └ .local
+│   │ └ share   # mixed data: Steam downloads and data, saved games, etc
+│   │   └ Steam
+│   │   │ └ controller_base   # all controller mappings and which game uses what
+│   │   │ │ └ templates   # place templates here, e.g. when you don't like EmuDeck but want to take over their controller profiles
+│   │   │ └ steamapps
+│   │   │ │ └ common   # game files, you'll visit this directory often if modding is your thing
+│   │   │ │ └ compatdata   # contains the Proton prefixes for each game that runs through any compatibility layer, i.e. not native for Linux
+│   │   │ │   └ <appID>/pfx/drive_c   # The virtual C: drive for that game. Saves may be further down in 'users/steamuser/' somewhere
+│   │   │ └ userdata/YourSteamID
+│   │   │   └ <appID>/remote   # save/config data for several games. Find AppID by e.g. opening the game's store page and look for the number in the URL
+│   │   │   └ config/grid   # location where SteamGridDB places imagery for non-Steam apps
+│   │   └ yuzu   # saves, NAND etc for the yuzu emulator
+│   │     └ nand/user/save/0000000000000000/32-character-long-directory  # all save games, sync this with SyncThing
+│   └ .steam/root/config/uioverrides/movies/   # location to add custom 'deck_startup.webm' files
+│   └ homebrew   # only exists if you installed Decky Loader
+└ run/media/mmcblk0p1   # microSD formatted through SteamOS
+```
