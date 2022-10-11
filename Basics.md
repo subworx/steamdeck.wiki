@@ -25,27 +25,28 @@ Your home directory (equivalent to `C:\Users\YourUserName`) is `/home/deck` (sin
 This is an incomplete list of the most important locations:
 
 ```
-/  # root
+/      # root
 └ home
 │ └ deck
-│   └ .config   # configuration data for the OS and several emulators, Decky plugins, the whole Ryujinx storage, ...
+│   └ .config                 # configuration data for the OS and several emulators, Decky plugins, the whole Ryujinx storage, ...
 │   └ .local
-│   │ └ share   # mixed data: Steam downloads and data, saved games, etc
+│   │ └ share                 # mixed data: Steam downloads and data, saved games, etc
 │   │   └ Steam
 │   │   │ └ controller_base   # all controller mappings and which game uses what
-│   │   │ │ └ templates   # place templates here, e.g. when you don't like EmuDeck but want to take over their controller profiles
+│   │   │ │ └ templates       # place controller templates here, e.g. when you don't like EmuDeck but want to take over their controller profiles
 │   │   │ └ steamapps
-│   │   │ │ └ common   # game files, you'll visit this directory often if modding is your thing
-│   │   │ │ └ compatdata   # contains the Proton prefixes for each game that runs through any compatibility layer, i.e. not native for Linux
-│   │   │ │   └ <appID>/pfx/drive_c   # The virtual C: drive for that game. Saves may be further down in 'users/steamuser/' somewhere
+│   │   │ │ └ common          # game files, you'll visit this directory often if modding is your thing
+│   │   │ │ └ compatdata      # contains the Proton prefixes for each game that runs through any compatibility layer, i.e. not native for Linux
+│   │   │ │   └ <appID>/pfx/drive_c   # The virtual C: drive for game <AppID>. Saves may be further down in 'users/steamuser/' somewhere
 │   │   │ └ userdata/YourSteamID
-│   │   │   └ <appID>/remote   # save/config data for several games. Find AppID by e.g. opening the game's store page and look for the number in the URL
-│   │   │   └ config/grid   # location where SteamGridDB places imagery for non-Steam apps
-│   │   └ yuzu   # saves, NAND etc for the yuzu emulator
+│   │   │   └ <appID>/remote  # save/config data for several games. Find AppID by e.g. opening the game's store page and look for the number in the URL
+│   │   │   └ config/grid     # location where SteamGridDB places imagery for non-Steam apps
+│   │   └ yuzu                # saves, NAND etc for the yuzu emulator
 │   │     └ nand/user/save/0000000000000000/32-character-long-directory  # all save games, sync this with SyncThing
-│   └ .steam/root/config/uioverrides/movies/   # location to add custom 'deck_startup.webm' files
-│   └ homebrew   # only exists if you installed Decky Loader
-└ run/media/mmcblk0p1   # microSD formatted through SteamOS
+│   └ .steam/root/config/uioverrides/movies/                             # location to add a custom 'deck_startup.webm' file
+│   └ homebrew                # only exists if you installed Decky Loader
+└ run/media/mmcblk0p1         # microSD formatted through SteamOS
+  └ steamapps                 # same layout as above in internal storage
 ```
 
 # Deadzone calibration
