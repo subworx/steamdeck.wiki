@@ -67,3 +67,14 @@ The thumb sticks by default have a very big deadzone set, that is a zone where y
 There's a nice [guide on reddit](https://www.reddit.com/r/SteamDeck/comments/w2gos4/psa_optimize_your_deadzones/) explaining everything with pictures.
 
 TL;DR: The default 8000 is **way** too high, you should be fine with 2000.
+
+# Steam Deck not booting / bootloop
+Put the device into "battery storage mode" as described in [this steamcommunity post](https://steamcommunity.com/app/1675200/discussions/0/3410930083331964510/#c3387291961142046601):
+- Enter bios on power on (power + Vol+) with power supplier disconnected.
+- Within the BIOS, use the D-Pad to navigate and the A button to select.
+- Navigate to Setup Utility.
+- Navigate to the Power menu.
+- Select Battery storage mode.
+- Select Yes to confirm.
+- Your Steam Deck should now power down into storage mode.
+- After this, connect power supplier and power on the deck.
