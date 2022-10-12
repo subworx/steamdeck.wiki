@@ -11,7 +11,7 @@ The Discover store (hereafter referred to as 'Discover') is your main and easies
 
 # System
 
-- **Bottles** (Discover) is a tool to manage Wine/Proton prefixes (the separate emulated Windows installations that run your Windows executables under Linux), so you can install missing libraries (Microsoft Visual C++ Redistributable and similar), edit the registry and similar. 
+- **Bottles** (Discover) is a tool to manage Wine/Proton prefixes (the separate emulated Windows installations that run your Windows executables under Linux), so you can install missing libraries (Microsoft Visual C++ Redistributable and similar), edit the registry and similar.<br>There's a [guide on reddit](https://www.reddit.com/r/SteamDeck/comments/wbyilj/guide_installing_windows_gamesmodslauncher_on/) on how to use Bottles.
 
 - **Core Keyboard** (Discover) as secondary keyboard in case the SteamOS one fails, or you need special keys like Ctrl, Alt, Function keys.
 
