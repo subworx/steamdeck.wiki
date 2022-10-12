@@ -1,6 +1,58 @@
 # xdg-desktop-portal automatic fix
+Currently there's a bug in SteamOS that often breaks non-Flatpak applications calling another application, like yuzu's "Open yuzu folder" does plain nothing instead of opening Dolphin.
+
+(Note: Flatpak apps are currently known broken due to a missing xdg-desktop-portal module that either needs to be manually reinstalled through pacman after every OS update, or until Valve adds that module to the base image.)
+
+This can be temporarily fixed once by opening a Konsole window and typing `systemctl restart --user xdg-desktop-portal`.
+
+A longer lasting workaround, until Valve finally fixes all of this, is an autostart entry.
+
+Create a new file `/home/deck/.config/autostart/xdg-desktop-portal.desktop` with following contents:
+```
+[Desktop Entry]
+Categories=
+Comment=Fix xdg-desktop-portal bug
+Exec=systemctl restart --user xdg-desktop-portal
+Icon=
+Name=xdg-desktop-portal fix
+StartupNotify=false
+Terminal=false
+Type=Application
+```
 
 # SyncThing autostart
+Taken from [reddit](https://www.reddit.com/r/SteamDeck/comments/vocyi5/start_syncthing_automatically_on_steamdeck_even/).
+
+After following these steps, during boot up you may see a browser window with a credential popup. This will vanish after a few seconds, you do not need to interact with it in any way.
+
+- Stop all running instances of SyncThing, including the tray icon, by selecting to Stop Service.
+- Create a new file `/home/deck/.config/systemd/user/syncthing.service`. File contents:
+  ```
+  [Unit]
+  Description=Syncthing
+  
+  [Service]
+  Type=simple
+  ExecStart=flatpak run --command=syncthing me.kozec.syncthingtk
+  Restart=on-failure
+  RestartSec=1
+  SuccessExitStatus=3 4
+  
+  [Install]
+  WantedBy=default.target
+  ```
+- Open Konsole.
+- Set SyncThing GTKs port 8080 to the SyncThing regular port 8384 instead to stop it from clashing with CEF Remote Debugging:<br>`sed -i 's/<address>127\.0\.0\.1:8080<\/address>/<address>127.0.0.1:8384<\/address>/' ~/.var/app/me.kozec.syncthingtk/config/syncthing/config.xml`
+- Run these commands to enable and start SyncThing automatically even in Gaming mode:
+  ```
+  systemctl --user enable syncthing
+  systemctl --user start syncthing
+  ```
+- To disable SyncThing for the future, run these commands:
+  ```
+  systemctl --user stop syncthing
+  systemctl --user disable syncthing
+  ```
 
 # 8 GB Swap
 Swap (pagefile on Windows) by default is set to 1 GB. Some games can profit from improving this to 4 or even 8 GB.
