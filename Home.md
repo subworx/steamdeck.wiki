@@ -14,6 +14,10 @@ I would recomend starting with the [Basics](https://github.com/subworx/steamdeck
 
 More or less interesting links to sites covering Steam Deck stuff.
 
+- [ProtonDB](https://www.protondb.com/) is **the** database of games running on Linux and which settings are recommended if some tweaking is needed. Receives more Steam Deck ratings now, take a look there to optimize your battery time.
+
+- [ShareDeck](https://sharedeck.games) has setting recommendations for quite a few games and allows users to add their own settings with approximate battery life results.
+
 - [mikeroyal's Steam Deck Guide](https://github.com/mikeroyal/Steam-Deck-Guide) - a big link list covering all kinds of aspects including development on the Steam Deck.
 
 - [Steam Deck HQ](https://steamdeckhq.com/) - site covering news, tips, game reviews, performance settings.
