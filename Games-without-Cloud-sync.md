@@ -86,7 +86,7 @@ The table is sorted by "Steam sorting" - leading "The" and "A" are ignored, so "
 | Kentucky Route Zero | `<Userhome>\Documents\KentuckyRouteZero` | `<Userhome>\Documents\KentuckyRouteZero` | `settings.krz` |
 | Knights of Pen and Paper +1 |
 | Knights of Pen and Paper 2 |
-| Legend of Grimrock 1 | 
+| The Legend of Grimrock 1 | 
 | Lilly Looking Through |
 | Lugaru HD |
 | Lumino City | `<AppData>\Roaming\com.stateofplaygames.LuminoCity\Local Store` | | `?SharedObjects` |
