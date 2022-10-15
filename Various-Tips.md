@@ -110,3 +110,24 @@ Thanks to [reddit](https://old.reddit.com/r/SteamDeck/comments/uddyat/desktop_mo
 - After booting into Game mode, go to the controller configuration for KDE Plasma and set it up with mouse/keyboard functions just like your Desktop mode setup is.
 
 Drawback: I have not yet found out how to properly exit that desktop-in-Gaming mode without forcefully killing the task via Steam button menu.
+
+# Downgrading a Flatpak app
+
+Find the commit (version) you want to downgrade to: 
+
+`flatpak remote-info --log flathub com.yourpackage.name` . 
+
+The list might be very long and the entry you look for will usually be the second from top. 
+
+Then you deploy the commit:
+
+`sudo flatpak update --commit=yourCommitNumber com.yourpackage.name` .
+
+Example: 
+```
+sudo flatpak update \
+  --commit=ec07ad6c54e803d1428e5580426a41315e50a14376af033458e7a65bfb2b64f0 \
+  org.gnome.Recipes
+```
+
+The backslashes `\` serve to continue the command on the next line. You can also type the whole command into one line and omit the `\`.
