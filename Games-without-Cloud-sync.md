@@ -10,6 +10,8 @@ One game is especially broken in a weird way: **Descenders**. It cloud syncs the
 
 Castle of Illusion Starring Mickey Mouse has cloud saves according to Steam, but they don't work for me at all. After exiting the game, there is no sync message, also no cloud save status displayed anywhere.
 
+Other than that, Steam is weird. Game X has no cloud sync, it says on the store and library page. I install the game, and the second it starts downloading, next to the Install/Play button it suddenly shows "Cloud Status: Up to date". Yay...
+
 - `<AppData>` is Windows-specific and refers to `C:\Users\YourUserName\AppData`.
 - `<Compatdata>` is Linux-specific and refers to the Proton environments stored in `<Steamapps>/compatdata` or, expanded, `~/.local/share/Steam/steamapps/compatdata`.
   - From what I have seen so far, `compatdata` always is in the same physical location the game is installed to. Installed to internal = compatdata is in internal storage, installled to MicroSD = compatdata is on MicroSD.
@@ -33,91 +35,315 @@ The table is sorted by "Steam sorting" - leading "The" and "A" are ignored, so "
 | Agent A | Registry | Registry | |
 | AI War: Fleet Command |
 | Air Conflicts - Secret Wars |
+| Alan Wake's American Nightmare |
+| Alien Breed 2: Assault |
+| Alien Zombie Megadeath |
+| Altitude |
+| Amnesia: The Dark Descent |
+| Ampu-Tea |
 | And Yet It Moves |
+| Angvik |
+| Anomaly Korea |
+| Another Perspective |
+| Antichamber |
+| Aquanox |
+| Aquanox 2 |
 | Aquaria |
+| Arcane Worlds |
+| ArcaniA |
+| Astro Tripper |
+| Atom Zombie Smasher |
+| Audiosurf |
+| Auditorium  |
+| Aura: Fate of the Ages |
 | Avadon: The Black Fortress |
+| AVSEQ |
+| Aztaka |
+| Back to the Future Episodes |
+| Bad Rats |
+| The Ball |
+| The Basement Collection |
 | BEEP |
 | Bejeweled 3 |
+| Ben There, Dan That! |
+| Beyond Good & Evil |
+| The Binding of Isaac |
+| BioShock |
+| BioShock 2 |
+| Bleed |
 | Blockland |
 | Bloo Kid 2 |
+| The Book of Unwritten Tales |
 | Botanicula |
+| BRAINPIPE: A Plunge to Unhumanity |
+| Breath of Death VII |
+| Broforce |
+| Broken Sword 1 |
+| Broken Sword 3 |
+| Brothers - A Tale of Two Sons |
+| Bunch of Heroes |
 | Burnout Paradise: The Ultimate Box |
+| Car Mechanic Simulator 2014 |
+| Cargo! The quest for gravity |
+| Cargo Commander |
+| Carmageddon 2: Carpocalypse now |
+| Carmageddon Max Pack |
+| Carmageddon TDR 2000 |
+| Caster |
 | Castle of Illlusion | `<Userdata>\227600\remote` | |
 | Cave Story+ |
+| Cave Story's Secret Santa |
 | Ceville |
+| Chantelise |
+| Chaos Domain |
+| Chime |
+| Chronicles of a Dark Lord: Episode 1 |
 | Cibele |
 | Circuits |
+| Cities in Motion 2 |
+| Cogs |
 | Coming Out On Top | `<AppData>\Roaming\renpy\Coming-Out-On-Top` | | `persistent` |
 | Command and Conquer: Red Alert 3 - Uprising |
+| Commando Jack |
+| Commandos: Behind Enemy Lines |
+| Commandos: Beyond the Call of Duty |
+| Commandos 2: Men of Courage |
+| Commandos 3: Destination Berlin |
+| Condemned: Criminal Origins |
+| Containment: The Zombie Puzzler |
+| Cosmic Trip |
 | Crayon Physics Deluxe | 
+| Critical Mass |
+| Crusader Kings II |
 | Crysis 2 Maximum Edition |
+| Cthulhu Saves the World |
+| Dangerous High School Girls in Trouble! |
+| Dark Fall 1: The Journal |
+| Dark Fall 2: Lights Out |
 | Dark Scavenger | 
+| Dark Souls: Prepare to Die Edition |
+| Dark Void Zero |
+| The Darkness II |
+| Data Jammers: FastForward |
+| Dead Bits | 
+| Dead Pixels |
 | Dead Space 2 |
 | DEFCON |
+| Defense Grid: The Awakening |
+| Defy Gravity |
+| Deiland |
+| Delete |
 | Delve Deeper |
+| Dephts of Peril |
+| Descent: Underground | 
+| The Desolate Hope |
+| Deus Ex: Game of the Year Edition | 
+| Deus Ex: Invisible War |
+| Deus Ex: Human Revolution - The Missing Link |
+| Disc Jam |
+| Disciples II: Rise of the Elves |
+| Distrain: Deluxe Edition |
+| DLC Quest |
+| Doc Clock: The Toasted Sandwich of Time |
+| Doki Doki Literature Club |
+| DOOM 3: BFG Edition |
 | Dragon Age: Origins |
 | Drakensang |
+| Driftmoon |
 | Dropsy | 
+| Duke Nukem: Manhattan Project |
+| Dungeon Hearts | 
 | Dungeons - The Dark Lord |
 | Dungeons of Dredmor |
 | Dwarfs!? |
 | Earh 2160 |
+| Eets |
 | Element4l |
 | Elite Dangerous |
+| Escape Goat |
 | Eschalon: Book 1 |
 | Eschalon: Book 2 |
+| Eufloria |
+| Eufloria HD |
 | Eversion |
 | Evil Genius |
+| EvilQuest |
+| Evopollution |
+| The Expendabros |
+| Explodemon |
+| Faeria |
 | Fancy Skulls |
+| F.E.A.R. |
+| F.E.A.R.: Extraction Point |
+| F.E.A.R.: Perseus Mandate |
+| F.E.A.R. 2: Project Origin |
+| Fingered |
 | A Fistful of Gun |
+| FLASHOUT 3D: Enhanced Edition |
+| FlatOut |
 | Flight of the Icarus |
+| Floating Point |
+| FLY'N |
+| Fractal: Make Blooms Not War |
 | Frozen Synapse |
+| Future Wars |
+| Galactic Civilizations II: Ultimate Edition |
+| Gateways |
+| Geneshift |
 | Gish |
 | Gods Will Be Watching |
+| Golden Axed: A Cancelled Prototype |
+| Grand Theft Auto IV: The Complete Edition |
+| Grand Theft Auto V |
 | Gratuitous Space Battles |
+| Greed: Black Border |
+| GRID |
+| GridRunner Revolution |
+| Grotesque Tactics: Evil Heroes |
+| The Guild II |
+| Gunman Clive |
+| Hack, Slash, Loot |
+| Hacker Evolution | 
+| Hacker Evolution - Untold |
+| Hacker Evolution Duality |
 | Hammerfight | 
+| Hammerwatch |
+| Hard Reset |
+| Harvest: Massive Encounter |
+| Headsnatchers |
 | Her Story |
+| Home |
+| Horizon Shift |
 | Hyper Light Drifter | 
 | iBomber Defense Pacific |
 | INMOST | 
+| Insanely Twisted Shadow Planet |
+| Inside a Star-filled Sky |
+| Insurgency |
 | The Invisible Hours |
+| Ionball 2: Ionstorm |
+| Iron Snout |
+| Jack Keane 2 - The Fire Within |
+| Jagged Alliance Gold |
+| Jamestown |
+| Jazzpunk: Director's Cut |
+| Jet Set Radio |
+| The Journey Down: Chapter One |
 | Journey to the Savage Planet | `<AppData>\Local\Towers\Saved\SaveGames` | | |
+| Just Cause |
+| Just Cause 3 |
+| KAMI |
 | Karateka |
 | Kentucky Route Zero | `<Userhome>\Documents\KentuckyRouteZero` | `<Userhome>\Documents\KentuckyRouteZero` | `settings.krz` |
+| KEO |
+| Killing Floor |
+| King Arthur's Gold |
+| Knights and Merchants |
 | Knights of Pen and Paper +1 |
 | Knights of Pen and Paper 2 |
-| The Legend of Grimrock 1 | 
+| Lara Croft and the Temple of Osiris |
+| Legend of Dungeon |
+| Legend of Grimrock 1 | 
+| The LEGO NINJAGO Movie Video Game |
 | Lilly Looking Through |
+| Lineway |
+| Litil Divil |
+| The Longest Journey |
 | Lugaru HD |
+| Lume |
 | Lumino City | `<AppData>\Roaming\com.stateofplaygames.LuminoCity\Local Store` | | `?SharedObjects` |
+| Lunar Flight |
+| Lunnye Devitsy |
+| Mafia |
+| Mafia II (Classic) |
+| Mafia II: Definitive Edition |
+| Magicka |
+| Magicmaker |
+| Making History: The Calm & The Storm |
+| Man in a Maze: Deathmatch |
 | Mass Effect 2 (2010) |
+| Max and the Magic Marker |
+| Mechanic Escape |
+| Memories of a Vagabond |
 | Men of War: Assault Squad | 
+| Metal Drift |
+| Mind Spheres |
 | MirrorMoon EP |
+| Mirror's Edge |
+| Monday Night Combat |
+| Monsti |
+| Morphblade |
+| Mortal Kombat Kollection |
+| Mount Your Friends |
 | Mr. Shifty | 
 | Multiwinia |
+| Mutant Storm Reloaded |
 | My Memory of Us |
+| NaissanceE |
+| Neverwinter Nights 2: Platinum |
 | A New Beginning - Final Cut | 
+| Ni no Kuni II: Revenant Kingdom |
 | Nikopol: Secrets of the Immortals |
+| Nidhogg |
+| NightSky |
 | Noct |
+| Normality |
 | NOT A HERO |
+| Nubarron: The adventure of an unlucky gnome |
+| Oddworld: Abe's Oddysee |
 | Offspring Fling! |
 | Old Man's Journey |
+| OlliOlli |
 | OlliOlli2: Welcome to Olliwood |
 | On the Rain-Slick Precipice of Darkness, Episode 1 |
 | On the Rain-Slick Precipice of Darkness, Episode 2 |
+| One Drop Bot |
 | One Finger Death Punch | `<Userhome>\Documents\SavedGames\One Finger Death Punch\Game_Save` | | |
 | Osmos |
+| PAC-MAN CHAMPIONSHIP EDITION 2 |
+| Painkilller Overdose |
+| Painkiller: Redemption |
+| Painkiller: Recurring Evil |
+| Pan-Pan |
 | Paper Monsters Recut |
+| Paper Wizards |
+| The Path |
 | Penumbra: Overture | 
+| Perfection |
 | Pesterquest |
+| Pid |
+| Pineapple Smash Crew |
 | Plain Sight |
+| The Plan |
 | Planetary Annihilation |
+| Plants vs. Zombies: Game of the Year |
+| Please, Don't Touch Anything |
 | Plunge |
-| Pulstar |
+| Poker Night at the Inventory |
+| POLE |
+| Pony Island |
+| Poof |
+| POSTAL |
+| Press Any Button |
+| Project Night |
 | Proteus |
+| Pulstar |
+| Puzzle Agent |
+| Puzzle Agent 2 |
+| Puzzle Bots |
+| QuestRun |
+| Radium |
 | Ravensword: Shadowlands |
+| Razor2: Hidden Skies |
+| Realms of the Haunting |
 | Receiver |
-| Red Dead Redemption II |
+| Recettear: An Item Shop's Tale |
+| Relic Hunters Zero: Remix |
+| Renegae Ops |
+| Reprisal Universe |
+| Reus |
+| Rex Rocket |
+| Rhythm Destruction | 
 | RoboBlitz |
 | RONIN |
 | Sam & Max episodes 1-5 | 
