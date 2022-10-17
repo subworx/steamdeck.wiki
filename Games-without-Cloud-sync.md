@@ -25,13 +25,13 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 
 | Game name | Windows | Linux | ignore pattern |
 | --- | --- | --- | --- |
-| <a name="num"></tag>1... 2... 3... KICK IT! (Drop That Beat Like an Ugly Baby) |
+| <a name="num"></a>1... 2... 3... KICK IT! (Drop That Beat Like an Ugly Baby) |
 | 10 Second Ninja X |
 | 1000 Amps | `<Steamapps>\common\1000 Amps` | `<Steamapps>/common/1000 Amps` | `!save?`<br>`*` | 
 | 10,000,000 |
 | 12 is Better Than 6 |
 | 8-Bit Bayonetta |
-| AaAaAA!!! - A Reckless Disregard for Gravity |
+| <a name="a"></a>AaAaAA!!! - A Reckless Disregard for Gravity |
 | Actual Sunlight |
 | Adventures of Pip |
 | Agent A | Registry | Registry | |
@@ -61,7 +61,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Avadon: The Black Fortress |
 | AVSEQ |
 | Aztaka |
-| Back to the Future Episodes |
+| <a name="b"></name>Back to the Future Episodes |
 | Bad Rats |
 | The Ball |
 | The Basement Collection |
@@ -85,7 +85,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Brothers - A Tale of Two Sons |
 | Bunch of Heroes |
 | Burnout Paradise: The Ultimate Box |
-| Car Mechanic Simulator 2014 |
+| <a name="c"></a>Car Mechanic Simulator 2014 |
 | Cargo! The quest for gravity |
 | Cargo Commander |
 | Carmageddon 2: Carpocalypse now |
@@ -119,7 +119,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Crusader Kings II |
 | Crysis 2 Maximum Edition |
 | Cthulhu Saves the World |
-| Dangerous High School Girls in Trouble! |
+| <a name="d"></a>Dangerous High School Girls in Trouble! |
 | Dark Fall 1: The Journal |
 | Dark Fall 2: Lights Out |
 | Dark Scavenger | 
@@ -158,7 +158,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Dungeons - The Dark Lord |
 | Dungeons of Dredmor |
 | Dwarfs!? |
-| Earh 2160 |
+| <a name="e"></a>Earh 2160 |
 | Eets |
 | Element4l |
 | Elite Dangerous |
@@ -173,7 +173,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Evopollution |
 | The Expendabros |
 | Explodemon |
-| Faeria |
+| <a name="f"></a>Faeria |
 | Fancy Skulls |
 | F.E.A.R. |
 | F.E.A.R.: Extraction Point |
@@ -189,7 +189,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Fractal: Make Blooms Not War |
 | Frozen Synapse |
 | Future Wars |
-| Galactic Civilizations II: Ultimate Edition |
+| <a name="g"></a>Galactic Civilizations II: Ultimate Edition |
 | Gateways |
 | Geneshift |
 | Gish |
@@ -204,7 +204,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Grotesque Tactics: Evil Heroes |
 | The Guild II |
 | Gunman Clive |
-| Hack, Slash, Loot |
+| <a name="h"></a>Hack, Slash, Loot |
 | Hacker Evolution | 
 | Hacker Evolution - Untold |
 | Hacker Evolution Duality |
@@ -217,7 +217,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Home |
 | Horizon Shift |
 | Hyper Light Drifter | 
-| iBomber Defense Pacific |
+| <a name="i"></a>iBomber Defense Pacific |
 | INMOST | 
 | Insanely Twisted Shadow Planet |
 | Inside a Star-filled Sky |
@@ -225,7 +225,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | The Invisible Hours |
 | Ionball 2: Ionstorm |
 | Iron Snout |
-| Jack Keane 2 - The Fire Within |
+| <a name="j"></a>Jack Keane 2 - The Fire Within |
 | Jagged Alliance Gold |
 | Jamestown |
 | Jazzpunk: Director's Cut |
@@ -234,7 +234,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Journey to the Savage Planet | `<AppData>\Local\Towers\Saved\SaveGames` | `<Compatdata>/973810/pfx/drive_c/users/steamuser/AppData/Local/Towers/Saved/SaveGames` | |
 | Just Cause |
 | Just Cause 3 |
-| KAMI |
+| <a name="k"></a>KAMI |
 | Karateka |
 | Kentucky Route Zero | `<Userhome>\Documents\KentuckyRouteZero` | `<Userhome>/Documents/KentuckyRouteZero` | `settings.krz` |
 | KEO |
@@ -243,7 +243,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Knights and Merchants |
 | Knights of Pen and Paper +1 |
 | Knights of Pen and Paper 2 |
-| Lara Croft and the Temple of Osiris |
+| <a name="l"></a>Lara Croft and the Temple of Osiris |
 | Legend of Dungeon |
 | Legend of Grimrock 1 | 
 | The LEGO NINJAGO Movie Video Game |
@@ -256,7 +256,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Lumino City | `<AppData>\Roaming\com.stateofplaygames.LuminoCity\Local Store` | `<Compatdata>/205020/pfx/drive_c/users/steamuser/AppData/Roaming/com.stateofplaygames.LuminoCity/Local Store` | `?SharedObjects` |
 | Lunar Flight |
 | Lunnye Devitsy |
-| Mafia |
+| <a name="m"></a>Mafia |
 | Mafia II (Classic) |
 | Mafia II: Definitive Edition |
 | Magicka |
@@ -281,7 +281,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Multiwinia |
 | Mutant Storm Reloaded |
 | My Memory of Us |
-| NaissanceE |
+| <a name="n"></a>NaissanceE |
 | Neverwinter Nights 2: Platinum |
 | A New Beginning - Final Cut | 
 | Ni no Kuni II: Revenant Kingdom |
@@ -292,7 +292,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Normality |
 | NOT A HERO |
 | Nubarron: The adventure of an unlucky gnome |
-| Oddworld: Abe's Oddysee |
+| <a name="o"></a>Oddworld: Abe's Oddysee |
 | Offspring Fling! |
 | Old Man's Journey |
 | OlliOlli |
@@ -302,7 +302,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | One Drop Bot |
 | One Finger Death Punch | `<Userhome>\Documents\SavedGames\One Finger Death Punch\Game_Save` | `<Compatdata`>/264200/pfx/drive_c/users/steamuser/Documents/SavedGames/One Finger Death Punch/Game_Save` | |
 | Osmos |
-| PAC-MAN CHAMPIONSHIP EDITION 2 |
+| <a name="p"></a>PAC-MAN CHAMPIONSHIP EDITION 2 |
 | Painkilller Overdose |
 | Painkiller: Redemption |
 | Painkiller: Recurring Evil |
@@ -333,8 +333,8 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Puzzle Agent |
 | Puzzle Agent 2 |
 | Puzzle Bots |
-| QuestRun |
-| Radium |
+| <a name="q"></a>QuestRun |
+| <a name="r"></a>Radium |
 | Ravensword: Shadowlands |
 | Razor2: Hidden Skies |
 | Realms of the Haunting |
@@ -348,7 +348,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Rhythm Destruction | 
 | RoboBlitz |
 | RONIN |
-| Sam & Max episodes 1-5 | 
+| <a name="s"></a>Sam & Max episodes 1-5 | 
 | Samorost 1 | 
 | Samorost 2 | 
 | Scratches: Director's Cut |
@@ -365,18 +365,19 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | System Shock 2 |
 | System Shock: Classic |
 | System Shock: Enhanced Edition |
-| Titan Souls |
+| <a name="t"></a>Titan Souls |
 | TrackMania2 Stadium |
 | Trauma |
 | Two Worlds: Epic Edition |
-| UnderRail |
+| <a name="u"></a>UnderRail |
 | Uplink |
 | Unmechanical | 
-| Vangers |
+| <a name="v"></a>Vangers |
 | VVVVVV |
-| Wasteland Angel |
+| <a name="w"></a>Wasteland Angel |
 | When Ski Lifts Go Wrong |
 | Windosill |
-| Xenonauts |
-| Yakuza Like A Dragon |
+| <a name="x"></a>Xenonauts |
+| <a name="y"></a>Yakuza Like A Dragon |
 | Youropa |
+| <a name="z"></a> | |
