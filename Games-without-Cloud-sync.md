@@ -30,6 +30,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | 1000 Amps | `<Steamapps>\common\1000 Amps` | `<Steamapps>/common/1000 Amps` | `!save?`<br>`*` | 
 | 10,000,000 |
 | 12 is Better Than 6 |
+| 7 Days to Die |
 | 8-Bit Bayonetta |
 | <a name="a"></a>AaAaAA!!! - A Reckless Disregard for Gravity |
 | Actual Sunlight |
@@ -38,8 +39,10 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | AI War: Fleet Command |
 | Air Conflicts - Secret Wars |
 | Alan Wake's American Nightmare |
+| Alice: Madness Returns |
 | Alien Breed 2: Assault |
 | Alien Zombie Megadeath |
+| Alpha Protocol |
 | Altitude |
 | Amnesia: The Dark Descent |
 | Ampu-Tea |
@@ -72,9 +75,12 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | The Binding of Isaac |
 | BioShock |
 | BioShock 2 |
+| BlazBlue: Calamity Trigger |
+| BlazBlue: Continuum Shift Extend |
 | Bleed |
 | Blockland |
 | Bloo Kid 2 |
+| Blood Omen 2: Legacy of Kain |
 | The Book of Unwritten Tales |
 | Botanicula |
 | BRAINPIPE: A Plunge to Unhumanity |
@@ -122,8 +128,12 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | <a name="d"></a>Dangerous High School Girls in Trouble! |
 | Dark Fall 1: The Journal |
 | Dark Fall 2: Lights Out |
+| Dark Messiah of Might & Magic: Single Player |
 | Dark Scavenger | 
-| Dark Souls: Prepare to Die Edition |
+| DARK SOULS: Prepare to Die Edition |
+| DARK SOULS II: Scholar of the First Sin |
+| DARK SOULS III |
+| DARK SOULS: REMASTERED |
 | Dark Void Zero |
 | The Darkness II |
 | Data Jammers: FastForward |
@@ -150,11 +160,14 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Doki Doki Literature Club |
 | DOOM 3: BFG Edition |
 | Dragon Age: Origins |
+| Dragon Age: Origins - Ultimate Edition |
 | Drakensang |
 | Driftmoon |
 | Dropsy | 
 | Duke Nukem: Manhattan Project |
 | Dungeon Hearts | 
+| Dungeon Siege 2 |
+| Dungeon Siege III |
 | Dungeons - The Dark Lord |
 | Dungeons of Dredmor |
 | Dwarfs!? |
@@ -173,20 +186,29 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Evopollution |
 | The Expendabros |
 | Explodemon |
-| <a name="f"></a>Faeria |
+| <a name="f"></a>Fable - The Lost Chapters |
+| Fable III |
+| Faeria |
+| Fallout III - Game of the Year Edition |
+| Fallout: New Vegas |
 | Fancy Skulls |
 | F.E.A.R. |
 | F.E.A.R.: Extraction Point |
 | F.E.A.R.: Perseus Mandate |
 | F.E.A.R. 2: Project Origin |
+| Final Fantasy VII |
 | Fingered |
 | A Fistful of Gun |
 | FLASHOUT 3D: Enhanced Edition |
 | FlatOut |
+| FlatOut 2 |
 | Flight of the Icarus |
 | Floating Point |
+| Fluffy Horde |
 | FLY'N |
 | Fractal: Make Blooms Not War |
+| Fractured Space |
+| Fragmental |
 | Frozen Synapse |
 | Future Wars |
 | <a name="g"></a>Galactic Civilizations II: Ultimate Edition |
@@ -195,8 +217,13 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Gish |
 | Gods Will Be Watching |
 | Golden Axed: A Cancelled Prototype |
+| Gothic 1 Classic |
+| Gothic II: Gold Classic |
+| Grand Theft Auto III |
 | Grand Theft Auto IV: The Complete Edition |
+| Grand Theft Auto: San Andreas |
 | Grand Theft Auto V |
+| Grand Theft Auto: Vice City |
 | Gratuitous Space Battles |
 | Greed: Black Border |
 | GRID |
@@ -236,6 +263,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Just Cause 3 |
 | <a name="k"></a>KAMI |
 | Karateka |
+| Keep Talking and Nobody Explodes |
 | Kentucky Route Zero | `<Userhome>\Documents\KentuckyRouteZero` | `<Userhome>/Documents/KentuckyRouteZero` | `settings.krz` |
 | KEO |
 | Killing Floor |
@@ -244,6 +272,8 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Knights of Pen and Paper +1 |
 | Knights of Pen and Paper 2 |
 | <a name="l"></a>Lara Croft and the Temple of Osiris |
+| Legacy of Kain: Soul Reaver |
+| Legacy of Kain: Soul Reaver 2 |
 | Legend of Dungeon |
 | Legend of Grimrock 1 | 
 | The LEGO NINJAGO Movie Video Game |
@@ -263,6 +293,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Magicmaker |
 | Making History: The Calm & The Storm |
 | Man in a Maze: Deathmatch |
+| Mass Effect (2007) |
 | Mass Effect 2 (2010) |
 | Max and the Magic Marker |
 | Mechanic Escape |
@@ -279,24 +310,30 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Mount Your Friends |
 | Mr. Shifty | 
 | Multiwinia |
+| Murderous Pursuits |
 | Mutant Storm Reloaded |
 | My Memory of Us |
 | <a name="n"></a>NaissanceE |
+| Neverwinter Nights: Enhanced Edition |
 | Neverwinter Nights 2: Platinum |
 | A New Beginning - Final Cut | 
 | Ni no Kuni II: Revenant Kingdom |
 | Nikopol: Secrets of the Immortals |
 | Nidhogg |
+| Nidhogg 2 |
+| Nier Replicant ver 1.22...|
 | NightSky |
 | Noct |
 | Normality |
 | NOT A HERO |
 | Nubarron: The adventure of an unlucky gnome |
-| <a name="o"></a>Oddworld: Abe's Oddysee |
+| <a name="o"></a>Oddworld: Abe's Exoddus |
+| Oddworld: Abe's Oddysee |
 | Offspring Fling! |
 | Old Man's Journey |
 | OlliOlli |
 | OlliOlli2: Welcome to Olliwood |
+| OMORI |
 | On the Rain-Slick Precipice of Darkness, Episode 1 |
 | On the Rain-Slick Precipice of Darkness, Episode 2 |
 | One Drop Bot |
@@ -310,6 +347,8 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Paper Monsters Recut |
 | Paper Wizards |
 | The Path |
+| Peggle Deluxe |
+| Peggle Nights |
 | Penumbra: Overture | 
 | Perfection |
 | Pesterquest |
@@ -327,15 +366,22 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Poof |
 | POSTAL |
 | Press Any Button |
+| Prey |
+| Prince of Persia |
+| Prince of Persia: The Sands of Time |
+| Prince of Persia: Warrior Within |
+| Prince of Persia: The Two Thrones |
 | Project Night |
 | Proteus |
 | Pulstar |
 | Puzzle Agent |
 | Puzzle Agent 2 |
 | Puzzle Bots |
-| <a name="q"></a>QuestRun |
+| <a name="q"></a>The Quarry |
+| QuestRun |
 | <a name="r"></a>Radium |
 | Ravensword: Shadowlands |
+| Rayman Legends |
 | Razor2: Hidden Skies |
 | Realms of the Haunting |
 | Receiver |
@@ -346,9 +392,15 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Reus |
 | Rex Rocket |
 | Rhythm Destruction | 
+| Risen 2 - Dark Waters |
+| Risk of Rain |
 | RoboBlitz |
+| Roguelands |
 | RONIN |
-| <a name="s"></a>Sam & Max episodes 1-5 | 
+| Run or Die |
+| <a name="s"></a>Sacred 2 Gold |
+| Sacred Citadel |
+| Sam & Max episodes 1-5 | 
 | Samorost 1 | 
 | Samorost 2 | 
 | Scratches: Director's Cut |
@@ -356,28 +408,82 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Secrets of Rætikon |
 | Shadowgrounds |
 | Shadowgrounds: Survivor |
+| Shadwen |
 | Shipwreck |
+| Sid Meier's Civilization VI |
+| Sim City 4 Deluxe |
+| The Sims 3 |
 | Sir, You Are Being Hunted |
 | Slam Bolt Scrappers |
+| Sleeping Dogs |
 | Space Giraffe |
+| Starbound |
+| Staxel |
 | Steel Storm: Burning Retribution |
+| Stick Fight: The Game |
 | The Swapper |
+| Sword Legacy Omen |
+| SYNTHETIK |
 | System Shock 2 |
 | System Shock: Classic |
 | System Shock: Enhanced Edition |
-| <a name="t"></a>Titan Souls |
+| <a name="t"></a> Thomas Was Alone |
+| Ticket to Ride |
+| Time Gentlemen, Please! |
+| Titan Quest |
+| Titan Souls |
+| To the Core |
+| Total War: SHOGUN 2 |
 | TrackMania2 Stadium |
-| Trauma |
+| Trapped Dead |
+| TRAUMA |
+| Tricky Towers |
+| Tropico 4 |
+| Turbo Pug DX |
+| Twin Sector |
 | Two Worlds: Epic Edition |
-| <a name="u"></a>UnderRail |
-| Uplink |
+| <a name="u"></a> UFO: Afterlight |
+| Ultimate Epic Battle Simulator |
+| The Uncertain: Last Quiet Day |
+| UnderRail |
+| Undertale |
 | Unmechanical | 
-| <a name="v"></a>Vangers |
+| UNSIGHTED |
+| Uplink |
+| <a name="v"></a>Vampire: The Masquerade - Bloodlines |
+| Vangers |
+| Vertical Drop Heroes HD |
+| Vertiginous Golf |
+| Vessel |
+| Viking: Battle for Asgard |
+| The Void |
 | VVVVVV |
-| <a name="w"></a>Wasteland Angel |
+| <a name="w"></a>Wake |
+| The Walking Dead |
+| The Walking Dead: Season Two |
+| Wallace & Gromit Episodes 1-4 |
+| Warhammer 40,000: Space Marine - Anniversary Edition |
+| Wasteland Angel |
+| Way to Go! |
+| Weird Worlds: Return to Infinite Space |
 | When Ski Lifts Go Wrong |
+| Will Glow the Wisp |
+| Wimp: Who Stole My Pants? |
 | Windosill |
-| <a name="x"></a>Xenonauts |
-| <a name="y"></a>Yakuza Like A Dragon |
+| Wings of Vi |
+| The Witch's Yarn |
+| The Wolf Among Us |
+| The Wonderful End of the World |
+| Woodle Tree Adventures |
+| Worms |
+| Worms Blast |
+| Worms Crazy Golf |
+| <a name="x"></a>X-COM: UFO Defense |
+| Xenonauts |
+| <a name="y"></a> Yakuza 3 Remastered |
+| Yakuza 4 Remastered |
+| Yakuza 5 Remastered |
+| Yakuza Like A Dragon |
 | Youropa |
-| <a name="z"></a> | |
+| <a name="z"></a>Zombie Shooter| 
+| Zombie Shooter 2 |
