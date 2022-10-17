@@ -25,7 +25,7 @@ The table is sorted by "Steam sorting" - leading "The" and "A" are ignored, so "
 | --- | --- | --- | --- |
 | 1... 2... 3... KICK IT! (Drop That Beat Like an Ugly Baby) |
 | 10 Second Ninja X |
-| 1000 Amps | `<Steamapps>\common\1000 Amps` |  | `!save?`<br>`*` | 
+| 1000 Amps | `<Steamapps>\common\1000 Amps` | `<Steamapps>/common/1000 Amps` | `!save?`<br>`*` | 
 | 10,000,000 |
 | 12 is Better Than 6 |
 | 8-Bit Bayonetta |
@@ -90,7 +90,7 @@ The table is sorted by "Steam sorting" - leading "The" and "A" are ignored, so "
 | Carmageddon Max Pack |
 | Carmageddon TDR 2000 |
 | Caster |
-| Castle of Illlusion | `<Userdata>\227600\remote` | |
+| Castle of Illlusion | `<Userdata>\227600\remote` | `<Userdata>/227600/remote` | |
 | Cave Story+ |
 | Cave Story's Secret Santa |
 | Ceville |
@@ -102,7 +102,7 @@ The table is sorted by "Steam sorting" - leading "The" and "A" are ignored, so "
 | Circuits |
 | Cities in Motion 2 |
 | Cogs |
-| Coming Out On Top | `<AppData>\Roaming\renpy\Coming-Out-On-Top` | | `persistent` |
+| Coming Out On Top | `<AppData>\Roaming\renpy\Coming-Out-On-Top` | `<Compatdata>/642090/pfx/drive_c/users/steamuser/AppData/Roaming/RenPy/Coming-Out-On-Top` | `persistent` |
 | Command and Conquer: Red Alert 3 - Uprising |
 | Commando Jack |
 | Commandos: Behind Enemy Lines |
@@ -229,12 +229,12 @@ The table is sorted by "Steam sorting" - leading "The" and "A" are ignored, so "
 | Jazzpunk: Director's Cut |
 | Jet Set Radio |
 | The Journey Down: Chapter One |
-| Journey to the Savage Planet | `<AppData>\Local\Towers\Saved\SaveGames` | | |
+| Journey to the Savage Planet | `<AppData>\Local\Towers\Saved\SaveGames` | `<Compatdata>/973810/pfx/drive_c/users/steamuser/AppData/Local/Towers/Saved/SaveGames` | |
 | Just Cause |
 | Just Cause 3 |
 | KAMI |
 | Karateka |
-| Kentucky Route Zero | `<Userhome>\Documents\KentuckyRouteZero` | `<Userhome>\Documents\KentuckyRouteZero` | `settings.krz` |
+| Kentucky Route Zero | `<Userhome>\Documents\KentuckyRouteZero` | `<Userhome>/Documents/KentuckyRouteZero` | `settings.krz` |
 | KEO |
 | Killing Floor |
 | King Arthur's Gold |
@@ -251,7 +251,7 @@ The table is sorted by "Steam sorting" - leading "The" and "A" are ignored, so "
 | The Longest Journey |
 | Lugaru HD |
 | Lume |
-| Lumino City | `<AppData>\Roaming\com.stateofplaygames.LuminoCity\Local Store` | | `?SharedObjects` |
+| Lumino City | `<AppData>\Roaming\com.stateofplaygames.LuminoCity\Local Store` | `<Compatdata>/205020/pfx/drive_c/users/steamuser/AppData/Roaming/com.stateofplaygames.LuminoCity/Local Store` | `?SharedObjects` |
 | Lunar Flight |
 | Lunnye Devitsy |
 | Mafia |
@@ -298,7 +298,7 @@ The table is sorted by "Steam sorting" - leading "The" and "A" are ignored, so "
 | On the Rain-Slick Precipice of Darkness, Episode 1 |
 | On the Rain-Slick Precipice of Darkness, Episode 2 |
 | One Drop Bot |
-| One Finger Death Punch | `<Userhome>\Documents\SavedGames\One Finger Death Punch\Game_Save` | | |
+| One Finger Death Punch | `<Userhome>\Documents\SavedGames\One Finger Death Punch\Game_Save` | `<Compatdata`>/264200/pfx/drive_c/users/steamuser/Documents/SavedGames/One Finger Death Punch/Game_Save` | |
 | Osmos |
 | PAC-MAN CHAMPIONSHIP EDITION 2 |
 | Painkilller Overdose |
