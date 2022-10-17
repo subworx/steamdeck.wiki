@@ -21,9 +21,11 @@ Other than that, Steam is weird. Game X has no cloud sync, it says on the store 
 
 The table is sorted by "Steam sorting" - leading "The" and "A" are ignored, so "A Plague Tale" is under "P" while "The Invisibile Hours" is under "I".
 
+Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z) 
+
 | Game name | Windows | Linux | ignore pattern |
 | --- | --- | --- | --- |
-| 1... 2... 3... KICK IT! (Drop That Beat Like an Ugly Baby) |
+| <a name="num"></tag>1... 2... 3... KICK IT! (Drop That Beat Like an Ugly Baby) |
 | 10 Second Ninja X |
 | 1000 Amps | `<Steamapps>\common\1000 Amps` | `<Steamapps>/common/1000 Amps` | `!save?`<br>`*` | 
 | 10,000,000 |
