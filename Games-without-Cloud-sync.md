@@ -480,10 +480,6 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Worms Crazy Golf |
 | <a name="x"></a>X-COM: UFO Defense |
 | Xenonauts |
-| <a name="y"></a> Yakuza 3 Remastered |
-| Yakuza 4 Remastered |
-| Yakuza 5 Remastered |
-| Yakuza Like A Dragon |
-| Youropa |
+| <a name="y"></a>Youropa |
 | <a name="z"></a>Zombie Shooter| 
 | Zombie Shooter 2 |
