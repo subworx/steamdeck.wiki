@@ -68,6 +68,11 @@ There's a nice [guide on reddit](https://www.reddit.com/r/SteamDeck/comments/w2g
 
 TL;DR: The default 8000 is **way** too high, you should be fine with 2000.
 
+# Enter BIOS
+- Shut down Steam Deck.
+- Hold `Volume Up` + `Power` until you hear a chime.
+- Select `Setup Utility` by using the d-pad and A or right trackpad + right trigger.
+
 # Steam Deck not booting / bootloop
 Put the device into "battery storage mode" as described in [this steamcommunity post](https://steamcommunity.com/app/1675200/discussions/0/3410930083331964510/#c3387291961142046601):
 - Enter bios on power on (power + Vol+) with power supplier disconnected.
