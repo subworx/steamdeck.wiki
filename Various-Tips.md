@@ -131,3 +131,11 @@ sudo flatpak update \
 ```
 
 The backslashes `\` serve to continue the command on the next line. You can also type the whole command into one line and omit the `\`.
+
+# Enlarge UMA Frame buffer Size
+This might fix stuttering in some games by reserving a greater amount of RAM as VRAM.
+- Shut down Steam Deck.
+- Enter the BIOS by holding `Volume Up` + `Power` until you hear a chime.
+- Select `Setup Utility` by using the d-pad and A or right trackpad + right trigger.
+- Open the tab `Advanced`, find `UMA Frame buffer Size`. Default is 1G. Change this to 2G or 4G.
+- Press the `View` button (above d-pad and left stick) to save and exit, confirm with Yes.
