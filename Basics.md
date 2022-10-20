@@ -39,8 +39,8 @@ This is an incomplete list of the most important locations:
 ```
 /      # root
 └ home
-│ └ deck
-│   └ .config                 # configuration data for the OS and several emulators, Decky plugins, the whole Ryujinx storage, ...
+│ └ deck                      # this is '~'
+│   └ .config                 # configuration data for the OS and several emulators, Decky plugins, the whole Ryujinx storage, Yuzu settings, ...
 │   └ .local
 │   │ └ share                 # mixed data: Steam downloads and data, saved games, etc
 │   │   └ Steam
@@ -49,13 +49,15 @@ This is an incomplete list of the most important locations:
 │   │   │ └ steamapps
 │   │   │ │ └ common          # game files, you'll visit this directory often if modding is your thing
 │   │   │ │ └ compatdata      # contains the Proton prefixes for each game that runs through any compatibility layer, i.e. not native for Linux
-│   │   │ │   └ <appID>/pfx/drive_c   # The virtual C: drive for game <AppID>. Saves may be further down in 'users/steamuser/' somewhere
+│   │   │ │ │ └ <appID>/pfx/drive_c   # The virtual C: drive for game <AppID>. Saves may be further down in 'users/steamuser/' somewhere
 │   │   │ └ userdata/YourSteamID
 │   │   │   └ <appID>/remote  # save/config data for several games. Find AppID by e.g. opening the game's store page and look for the number in the URL
 │   │   │   └ config/grid     # location where SteamGridDB places imagery for non-Steam apps
 │   │   └ yuzu                # saves, NAND etc for the yuzu emulator
-│   │     └ nand/user/save/0000000000000000/32-character-long-directory  # all save games, sync this with SyncThing
-│   └ .steam/root/config/uioverrides/movies/                             # location to add a custom 'deck_startup.webm' file
+│   │     └ nand/user/save/0000000000000000/32-character-long-directory     # all yuzu save games, sync this with SyncThing
+│   └ .steam
+│   │   └ root/config/uioverrides/movies/                                   # custom 'deck_startup.webm' startup movies
+│   │   └ steam/tenfoot/resource/images/library/controller/binding_icons/   # user created virtual menu icons
 │   └ homebrew                # only exists if you installed Decky Loader
 └ run/media/mmcblk0p1         # microSD formatted through SteamOS
   └ steamapps                 # same layout as above in internal storage
