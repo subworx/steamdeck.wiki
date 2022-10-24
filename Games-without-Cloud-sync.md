@@ -11,7 +11,7 @@ One game is especially broken in a weird way: **Descenders**. It cloud syncs the
 
 **Castle of Illusion Starring Mickey Mouse** has cloud saves according to Steam, but they don't work for me at all. After exiting the game, there is no sync message, also no cloud save status displayed anywhere.
 
-**The Secret of Monkey Island: Special Edition** (part 1 and 2) both sync the settings as well, without a possibility to turn that off. That means either you run the game on your desktop in 1280x800, or run the proper desktop resolution (say 1920x1080) and on the next sync the game will crash on Deck.
+**The Secret of Monkey Island: Special Edition** syncs the settings as well, without a possibility to turn that off. That means either you run the game on your desktop in 1280x800, or run the proper desktop resolution (say 1920x1080) and on the next sync the game will crash on Deck. Monkey Island 2 SE works fine.
 
 Other than that, Steam is weird. Game X has no cloud sync, it says on the store and library page. I install the game, and the second it starts downloading, next to the Install/Play button it suddenly shows "Cloud Status: Up to date". Yay...
 
@@ -307,7 +307,6 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | MirrorMoon EP |
 | Mirror's Edge |
 | Monday Night Combat |
-| Monkey Island 2: Special Edition<br>**Disable Steam Cloud** | `<AppData>\Roaming\LucasArts\Monkey Island 2 Special Edition` | `<CompatData>/32460/pfx/drive_c/users/steamuser/AppData/Roaming/LucasArts/Monkey Island 2 Special Edition` | `Settings.ini`<br>`steam_autocloud.vdf` |
 | Monsti |
 | Morphblade |
 | Mortal Kombat Kollection |
