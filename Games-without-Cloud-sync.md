@@ -307,6 +307,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | MirrorMoon EP |
 | Mirror's Edge |
 | Monday Night Combat |
+| Monkey Island 2: Special Edition<br>**Disable Steam Cloud** | `<AppData>\Roaming\LucasArts\Monkey Island 2 Special Edition` | `<CompatData>/32460/pfx/drive_c/users/steamuser/AppData/Roaming/LucasArts/Monkey Island 2 Special Edition` | `Settings.ini`<br>`steam_autocloud.vdf` |
 | Monsti |
 | Morphblade |
 | Mortal Kombat Kollection |
@@ -408,7 +409,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Samorost 2 | 
 | Scratches: Director's Cut |
 | Secret World Legends |
-| The Secret of Monkey Island: Special Edition | `<AppData>\Roaming\LucasArts\The Secret of Monkey Island Special Edition` | `<CompatData>/32360/pfx/drive_c/users/steamuser/AppData/Roaming/LucasArts/The Secret of Monkey Island Special Edition` | `Settings.ini`<br>`steam_autocloud.vdf` |
+| The Secret of Monkey Island: Special Edition<br>**Disable Steam Cloud** | `<AppData>\Roaming\LucasArts\The Secret of Monkey Island Special Edition` | `<CompatData>/32360/pfx/drive_c/users/steamuser/AppData/Roaming/LucasArts/The Secret of Monkey Island Special Edition` | `Settings.ini`<br>`steam_autocloud.vdf` |
 | Secrets of Rætikon |
 | Shadowgrounds |
 | Shadowgrounds: Survivor |
