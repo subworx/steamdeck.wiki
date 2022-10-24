@@ -5,7 +5,8 @@ The table shows `game name, savegame location Windows, savegame location Linux, 
 Of course you do not have to have the game installed on PC, if you want to sync the savegame nonetheless to have a backup in case the Deck breaks, just chose any PC directory as target and set that to `Receive only` on PC.
 
 If the savegame is stored in the Windows registry, this is denoted by the value `Registry` in the Windows/Linux fields. It is possible to use the Wine registry editor to export these paths and import them on the other system, but I won't go into that in any way.
-**Notable broken stuff **
+
+**Notable broken stuff**
 
 One game is especially broken in a weird way: **Descenders**. It cloud syncs the registry entries which store progress properly. BUT it does not load/write these if the game is started in Steam Offline mode or without network connectivity.
 
