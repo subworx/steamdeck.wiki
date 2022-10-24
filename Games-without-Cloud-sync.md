@@ -5,10 +5,13 @@ The table shows `game name, savegame location Windows, savegame location Linux, 
 Of course you do not have to have the game installed on PC, if you want to sync the savegame nonetheless to have a backup in case the Deck breaks, just chose any PC directory as target and set that to `Receive only` on PC.
 
 If the savegame is stored in the Windows registry, this is denoted by the value `Registry` in the Windows/Linux fields. It is possible to use the Wine registry editor to export these paths and import them on the other system, but I won't go into that in any way.
+**Notable broken stuff **
 
 One game is especially broken in a weird way: **Descenders**. It cloud syncs the registry entries which store progress properly. BUT it does not load/write these if the game is started in Steam Offline mode or without network connectivity.
 
-Castle of Illusion Starring Mickey Mouse has cloud saves according to Steam, but they don't work for me at all. After exiting the game, there is no sync message, also no cloud save status displayed anywhere.
+**Castle of Illusion Starring Mickey Mouse** has cloud saves according to Steam, but they don't work for me at all. After exiting the game, there is no sync message, also no cloud save status displayed anywhere.
+
+**The Secret of Monkey Island: Special Edition** (part 1 and 2) both sync the settings as well, without a possibility to turn that off. That means either you run the game on your desktop in 1280x800, or run the proper desktop resolution (say 1920x1080) and on the next sync the game will crash on Deck.
 
 Other than that, Steam is weird. Game X has no cloud sync, it says on the store and library page. I install the game, and the second it starts downloading, next to the Install/Play button it suddenly shows "Cloud Status: Up to date". Yay...
 
@@ -405,6 +408,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Samorost 2 | 
 | Scratches: Director's Cut |
 | Secret World Legends |
+| The Secret of Monkey Island: Special Edition | `<AppData>\Roaming\LucasArts\The Secret of Monkey Island Special Edition` | `<CompatData>/32360/pfx/drive_c/users/steamuser/AppData/Roaming/LucasArts/The Secret of Monkey Island Special Edition` | `Settings.ini`<br>`steam_autocloud.vdf` |
 | Secrets of Rætikon |
 | Shadowgrounds |
 | Shadowgrounds: Survivor |
