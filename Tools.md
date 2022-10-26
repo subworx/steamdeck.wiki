@@ -31,6 +31,8 @@ The Discover store (hereafter referred to as 'Discover') is your main and easies
 
 - **CrankShaft** (WEB LINK) is another plugin loader not compatible with Decky.
 
+- **Steam-Play-None** ([GitHub](https://github.com/Scrumplex/Steam-Play-None)) is a compatibility tool in case Steam decides running a Windows binary through Proton would be better than running the actual Linux native binary (if one exists). If you have a game that runs through Proton instead of native, install this compatibility tool and assign it in the Compatility tool section of the game's properties page.
+
 # Miscellaneous
 
 - **SGDBoop** (Discover) is an extension that allows to installl [StreamGridDB](https://www.steamgriddb.com) images for Steam (mainly non-Steam games and emulated titles) through your browser. SteamGridDB is a huge database of icons, logos, so-called heros etc. For setup, check out the [instructions for SGDBoop](https://www.steamgriddb.com/boop). If the test popup does not show, this is due to a SteamOS bug by Valve. Open `Konsole` and run `systemctl restart --user xdg-desktop-portal`. Now the test popup will show instantly. Until Valve fixes this, the command will need to be repeated every time you switch to desktop and nothing pops up when trying to add an image to Steam. The [Various Tips](https://github.com/subworx/steamdeck/wiki/Various Tips) page shows a way to do that automatically every time you switch to desktop.
