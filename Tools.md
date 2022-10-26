@@ -38,3 +38,7 @@ The Discover store (hereafter referred to as 'Discover') is your main and easies
 # Game Collections, Library Managers
 
 - **BoilR** (Discover, or preferred release download from [GitHub](https://github.com/PhilipK/BoilR)) adds all kinds of non-Steam games to Steam and fetches cover art from SteamGridDB, kind of like Steam ROM Manager for ROMs.
+
+# Linux
+
+- **DistroBox** ([GitHub](https://github.com/89luca89/distrobox/blob/main/docs/posts/install_rootless.md)) allows installing a second Linux distribution in parallel, using its binaries and even graphical programs. This allows actually using package managers and similar without the changes getting lost during an OS upgrade. GamingOnLinux has good [installation instructions](https://www.gamingonlinux.com/2022/09/distrobox-can-open-up-the-steam-deck-to-a-whole-new-world/) as well.
