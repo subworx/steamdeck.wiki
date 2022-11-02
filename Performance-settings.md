@@ -51,6 +51,8 @@ c801 - GPU Clock Frequency
 ```
 
 ## Values:
+**After changing any of the values, a full reboot is required for Steam to pick up the changes. Restarting the Steam client from the power menu is not sufficient.**
+
 **GPU Clock Frequency**: `c801` (200), `ac02` (300), `9003` (400), `f403` (500), `d804` (600), `bc05` (700), `a006` (800), `8407` (900), `e807` (1000), `cc08` (1100), `b009` (1200), `940a` (1300), `f80a` (1400), `dc0b` (1500), `c00c` (1600).
 
 **Framerate Limit**: you can enter anything you like, really. `3c` is 60 fps,  `00` is disable limit, defaults would be numbers divisible by the current Refresh Rate. **Verification needed**: what happens if Framerate Limit > Refresh Rate? Should not cause any problems, but better test.
@@ -70,3 +72,4 @@ c801 - GPU Clock Frequency
 **Profile enabled**: `00` for Off, `01` for On.
 
 **Manual GPU Clock Control enabled**: `01` for Off, `02` for On. (What the...?)
+
