@@ -15,7 +15,7 @@ Example:
     }
 ```
 
-On my Steam Deck, most games have this 70 character format, starting with 08. For a few games (some demos I played and uninstalled, but also e.g. Sunset Overdrive), it instead is shorter (60 characters - `102818002000300138dc0b40044805500058006000683c70017801800105`), I can see a few identical things (`dc0b` for 1600 MHz GPU Limit, 3c for 60 fps or Refresh Rate). No idea what's up with that. After starting the game and changing a setting, it instead turned into a 66 character string (`08c00c103c18002000300138dc0b40044805500058006000683c70017801800105`).
+On my Steam Deck, most games have this 70 character format, starting with `08`. For a few games (some demos I played and uninstalled, but also e.g. Sunset Overdrive), it instead is shorter (60 characters - `102818002000300138dc0b40044805500058006000683c70017801800105`), I can see a few identical things (`dc0b` for 1600 MHz GPU Limit, `3c` for 60 fps or Refresh Rate). No idea what's up with that. After starting the game and changing a setting, it instead turned into a 66 character string (`08c00c103c18002000300138dc0b40044805500058006000683c70017801800105`).
 
 I'm at a loss what to make of this.
 
