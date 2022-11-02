@@ -1,0 +1,71 @@
+# Performance settings
+Per game performance settings are stored in `~/.local/share/Steam/config/config.vdf` which actually is JSON.
+
+In the section `InstallConfigStore/Software/Valve/Steam/Perf/GameProfiles/App/`, each installed game and non-Steam app is listed by their AppID.
+
+Example:
+
+```
+    "115800"
+    {
+      "0"
+      {
+        "0"  "08c801103c180020002803300138dc0b40044805500058016000683c70017802800105"
+      }
+    }
+```
+
+On my Steam Deck, most games have this 70 character format, starting with 08. For a few games (some demos I played and uninstalled, but also e.g. Sunset Overdrive), it instead is shorter (60 characters - `102818002000300138dc0b40044805500058006000683c70017801800105`), I can see a few identical things (`dc0b` for 1600 MHz GPU Limit, 3c for 60 fps or Refresh Rate). No idea what's up with that. After starting the game and changing a setting, it instead turned into a 66 character string (`08c00c103c18002000300138dc0b40044805500058006000683c70017801800105`).
+
+I'm at a loss what to make of this.
+
+
+Anyway, let's take apart what we can. More knowledge is welcome, I managed to figure out at least the things that can be changed through the performance UI.
+
+`08c801103c180020002803300138dc0b40044805500058016000683c70017802800105`
+
+```
+08   - unknown
+c801 - GPU Clock Frequency
+10   - unknown
+3c   - Framerate Limit
+18   - unknown
+00   - Half Rate Shading
+200028 - unknown
+03   - Watts (TDP)
+300138dc0b40 - unknown
+04   - Scaling Filter
+48   - unknown
+05   - FSR Sharpness
+500058 - unknown
+01   - TDP Limiter enabled
+600068
+3c   - Refresh Rate
+70   - unknown
+01   - Profile enabled
+78   - unknown
+02   - Manual GPU Clock Control enabled
+800105 - unknown
+```
+
+## Allowed values:
+**GPU Clock Frequency**: `c801` (200), `ac02` (300), `9003` (400), `f403` (500), `d804` (600), `bc05` (700), `a006` (800), `8407` (900), `e807` (1000), `cc08` (1100), `b009` (1200), `940a` (1300), `f80a` (1400), `dc0b` (1500), `c00c` (1600).
+
+**Framerate Limit**: you can enter anything you like, really. `3c` is 60 fps,  `00` is disable limit, defaults would be numbers divisible by the current Refresh Rate. **Verification needed**: what happens if Framerate Limit > Refresh Rate? Should not cause any problems, but better test.
+
+**Half Rate Shading**: `00` for Off, `01` for On.
+
+**Watts** (TDP): Range of `03`-`0f` (3-15W).
+
+**Scaling Filter**: `1` (FSR), `2` (Nearest), `3` (Integer), `4` (Linear).
+
+**FSR Sharpness**: Range of `01`-`05`.
+
+**TDP Limiter enabled**: `00` for Off, `01` for On.
+
+**Refresh Rate**: Range of `28`-`3c` (40-60).
+
+**Profile enabled**: `00` for Off, `01` for On.
+
+**Manual GPU Clock Control enabled**: `01` for Off, `02` for On. (What the...?)
+
