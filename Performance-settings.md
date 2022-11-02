@@ -1,4 +1,4 @@
-# Performance settings
+# General Info
 Per game performance settings are stored in `~/.local/share/Steam/config/config.vdf` which actually is JSON.
 
 In the section `InstallConfigStore/Software/Valve/Steam/Perf/GameProfiles/App/`, each installed game and non-Steam app is listed by their AppID.
@@ -19,7 +19,7 @@ On my Steam Deck, most games have this 70 character format, starting with `08`. 
 
 I'm at a loss what to make of this, but my guess is that you can overwrite pretty much any game's settings with the 70 character string. If it's borked, either "Reset to Defaults" in the performance tool in-game, or delete the set of lines for the broken game.
 
-
+# Analysis
 Anyway, let's take apart what we can. More knowledge is welcome, I managed to figure out at least the things that can be changed through the performance UI.
 
 `08c801103c180020002803300138dc0b40044805500058016000683c70017802800105`
