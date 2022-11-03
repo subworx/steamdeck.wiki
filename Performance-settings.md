@@ -47,7 +47,21 @@ c801 - GPU Clock Frequency
 78   - unknown
 02   - Manual GPU Clock Control enabled
 800105 - unknown
+```
 
+```
+08c801103c180020002803300138dc0b40044805500058016000683c70017802800105
+  ^^^^  ^^  ^^      ^^            ^^  ^^      ^^      ^^  ^^  ^^
+  |     |   |       |             |   |       |       |   |   |
+  |     |   |       |             |   |       |       |   |   Manual GPU Clock Control enabled
+  |     |   |       |             |   |       |       |   Profile enabled
+  |     |   |       |             |   |       |       Refresh Rate
+  |     |   |       |             |   |       TDP Limiter enabled
+  |     |   |       |             |   FSR Sharpness
+  |     |   |       Watts (TDP)   Scaling Filter
+  |     |   Half Rate Shading
+  |     Framerate Limit
+  GPU Clock Frequency
 ```
 
 ## Values:
