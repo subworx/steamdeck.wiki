@@ -139,3 +139,7 @@ This might fix stuttering in some games by reserving a greater amount of RAM as 
 - Select `Setup Utility` by using the d-pad and A or right trackpad + right trigger.
 - Open the tab `Advanced`, find `UMA Frame buffer Size`. Default is 1G. Change this to 2G or 4G.
 - Press the `View` button (above d-pad and left stick) to save and exit, confirm with Yes.
+
+# Temporary fix for 7300 RPM fan bursts
+
+https://www.reddit.com/r/SteamDeck/comments/yc4md2/fix_for_unexpected_7300rpm_fan_bursts_in_latest/
