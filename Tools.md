@@ -37,7 +37,8 @@ The Discover store (hereafter referred to as 'Discover') is your main and easies
 
 - **SGDBoop** (Discover) is an extension that allows to installl [StreamGridDB](https://www.steamgriddb.com) images for Steam (mainly non-Steam games and emulated titles) through your browser. SteamGridDB is a huge database of icons, logos, so-called heros etc. For setup, check out the [instructions for SGDBoop](https://www.steamgriddb.com/boop). If the test popup does not show, this is due to a SteamOS bug by Valve. Open `Konsole` and run `systemctl restart --user xdg-desktop-portal`. Now the test popup will show instantly. Until Valve fixes this, the command will need to be repeated every time you switch to desktop and nothing pops up when trying to add an image to Steam. The [Various Tips](https://github.com/subworx/steamdeck/wiki/Various Tips) page shows a way to do that automatically every time you switch to desktop.
 
-# Game Collections, Library Managers
+# Game Collections, Library Managers, Launchers
+- **Ubisoft Connect** games can be installed and linked to Steam directly with [this reddit guide](https://www.reddit.com/r/SteamDeck/comments/y8sgos/launching_ubisoft_games_to_steam_without_going/).
 
 - **BoilR** (Discover, or preferred release download from [GitHub](https://github.com/PhilipK/BoilR)) adds all kinds of non-Steam games to Steam and fetches cover art from SteamGridDB, kind of like Steam ROM Manager for ROMs.
 
