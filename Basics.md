@@ -85,3 +85,10 @@ Put the device into "battery storage mode" as described in [this steamcommunity 
 - Select Yes to confirm.
 - Your Steam Deck should now power down into storage mode.
 - After this, connect power supplier and power on the deck.
+
+# USB Port reset
+It can happen that the USB port becomes unresponsive and neither charges nor docks. A reboot doesn't resolve this.
+
+Fix: Hold the volume down button and the “…” at the same time until you feel a slight rumble.
+
+Afterwards, the USB port should work as usual again.
