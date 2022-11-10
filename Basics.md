@@ -92,3 +92,9 @@ It can happen that the USB port becomes unresponsive and neither charges nor doc
 Fix: Hold the volume down button and the “…” at the same time until you feel a slight rumble.
 
 Afterwards, the USB port should work as usual again.
+
+# System repair
+- Create boot media and boot it.
+- Select `Terminal with repair tools`.
+- Enter `sudo ~/tools/repair_device.sh chroot`.
+- Now the file structure should be the exact same as on a live system and you can e.g. manipulate the ~/.local/share/Steam directory.
