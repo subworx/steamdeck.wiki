@@ -402,6 +402,7 @@ Jump to [#](#num) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h
 | Roguelands |
 | RONIN |
 | Run or Die |
+| Rusty Lake: Roots | `<AppData>\Roaming\com.RustyLake.RustyLakeRoots\Local Store\#SharedObjects\RustyLakeRoots.swf\` | `<CompatData>/532110/pfx/drive_c/users/steamuser/AppData/Roaming/com.RustyLake.RustyLakeRoots/Local Store/#SharedObjects/RustyLakeRoots.swf/` |
 | <a name="s"></a>Sacred 2 Gold |
 | Sacred Citadel |
 | Sam & Max episodes 1-5 | 
