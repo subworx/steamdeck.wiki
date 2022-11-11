@@ -44,13 +44,14 @@ This is an incomplete list of the most important locations:
 │   └ .local
 │   │ └ share                 # mixed data: Steam downloads and data, saved games, etc
 │   │   └ Steam
-│   │   │ └ controller_base   # all controller mappings and which game uses what
+│   │   │ └ controller_base   # basic controller mappings
 │   │   │ │ └ templates       # place controller templates here, e.g. when you don't like EmuDeck but want to take over their controller profiles
 │   │   │ └ steamapps
 │   │   │ │ └ common          # game files, you'll visit this directory often if modding is your thing
+│   │   │ │ | └ Steam Controller Configs/<YourSteamID>/config  # custom controller configurations
 │   │   │ │ └ compatdata      # contains the Proton prefixes for each game that runs through any compatibility layer, i.e. not native for Linux
-│   │   │ │ │ └ <appID>/pfx/drive_c   # The virtual C: drive for game <AppID>. Saves may be further down in 'users/steamuser/' somewhere
-│   │   │ └ userdata/YourSteamID
+│   │   │ │ │ └ <appID>/pfx/drive_c   # The virtual C: drive for game <AppID>. Saves may be further down in '/users/steamuser/' somewhere
+│   │   │ └ userdata/<YourSteamID>
 │   │   │   └ <appID>/remote  # save/config data for several games. Find AppID by e.g. opening the game's store page and look for the number in the URL
 │   │   │   └ config/grid     # location where SteamGridDB places imagery for non-Steam apps
 │   │   └ yuzu                # saves, NAND etc for the yuzu emulator
