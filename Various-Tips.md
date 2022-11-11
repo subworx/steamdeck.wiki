@@ -143,3 +143,8 @@ This might fix stuttering in some games by reserving a greater amount of RAM as 
 # Temporary fix for 7300 RPM fan bursts
 
 https://www.reddit.com/r/SteamDeck/comments/yc4md2/fix_for_unexpected_7300rpm_fan_bursts_in_latest/
+
+# Asynchronous shader processing
+DXVK Async is integrated in ProtonGE and can be installed manually [reddit link](https://old.reddit.com/r/SteamDeck/comments/vvu2kf/guide_how_to_drastically_reduce_shader_caching/) for other games.
+
+Change the game's launch option to `DXVK_ASYNC=1 %command%` to enable.
