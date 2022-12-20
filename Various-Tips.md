@@ -92,7 +92,7 @@ By default, screenshots are buried somewhere in the directory structure (have to
 - In Desktop mode, open the Steam client.
 - Menu Steam -> Settings -> In-Game. Click the button "Screenshot Folder" and navigate to the directory you just created.
 
-# Add KDE Plasma in Gaming mode
+# Start KDE Plasma from Gaming mode
 Thanks to [reddit](https://old.reddit.com/r/SteamDeck/comments/uddyat/desktop_mode_within_gaming_mode/)
 
 - In Desktop mode, create a new file in your home directory with the extension `.sh`. I'll call it `start_plasma.sh`.<br>
@@ -100,14 +100,24 @@ Thanks to [reddit](https://old.reddit.com/r/SteamDeck/comments/uddyat/desktop_mo
   ```
   #!/bin/sh
   unset LD_PRELOAD
-  exec startplasma-wayland --xwayland --x11-display $DISPLAY --no-lockscreen --width 1280 --height 800 -- plasma_session
+
+  rm -rf /tmp/desktop-mode
+  mkdir -p /tmp/desktop-mode
+  cat > /tmp/desktop-mode/kwin_wayland_wrapper << EOF
+  #!/bin/sh
+  $(which kwin_wayland_wrapper) --no-lockscreen --width 1280 --height 800 --x11-display $DISPLAY \$@
+  EOF
+  chmod +x /tmp/desktop-mode/kwin_wayland_wrapper
+  
+  kwriteconfig5 --file startkderc --group General --key systemdBoot false
+  PATH=/tmp/desktop-mode:$PATH startplasma-wayland
+  kwriteconfig5 --file startkderc --group General --key systemdBoot --delete
   ```
-  Note the space between `--` and `plasma_session`.
 - Make the file executable (`chmod +x start_plasma.sh` in Konsole, right-click, Properties, Permissions in KDE).
 - Open Steam in Desktop mode, Add a non-Steam game. Select "All Files" from the file type dropdown, then look for `start_plasma.sh` and select that.
 - Search your library for `plasma`, right-click the new entry and select Properties. Rename it to `KDE Plasma`.
 - If you have setup [SGDBoop](https://github.com/subworx/steamdeck/wiki/Essential-tools#miscellaneous), open your Browser, navigate to [steamgriddb.com](https://www.steamgriddb.com/game/5326190) and add the icons you like. (I chose the set by CarJem Generations.)
-- After booting into Game mode, go to the controller configuration for KDE Plasma and set it up with mouse/keyboard functions just like your Desktop mode setup is.
+- After booting into Game mode, go to the controller configuration for KDE Plasma and set it up with mouse/keyboard functions just like your regular Desktop mode setup.
 
 Drawback: I have not yet found out how to properly exit that desktop-in-Gaming mode without forcefully killing the task via Steam button menu.
 
