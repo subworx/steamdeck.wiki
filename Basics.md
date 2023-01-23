@@ -99,3 +99,8 @@ Afterwards, the USB port should work as usual again.
 - Select `Terminal with repair tools`.
 - Enter `sudo ~/tools/repair_device.sh chroot`.
 - Now the file structure should be the exact same as on a live system and you can e.g. manipulate the ~/.local/share/Steam directory.
+
+# Crash logging
+- Add launch option `PROTON_LOG=1 %command%`. If you already have another launch option for the game in question, simply add `PROTON_LOG=1` before `%command%.
+- Logs are stored in ~/steam-<gameID>.log
+
